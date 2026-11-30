@@ -1,6 +1,6 @@
 # A.C.E. Recon Terms of Service
 
-Version 2026-11-30.
+Version 2026-12-01.
 
 These terms are an agreement between you and Ace, Private Investigations LLC ("we", "us"). "You" means the person who activates or uses
 A.C.E. Recon (the "Software") and the business they act for. By activating, purchasing or using the Software you agree
@@ -16,7 +16,8 @@ We grant you a limited, non-exclusive, non-transferable license to install and u
 workstations included in your active plan (for example, one workstation on Solo, two on Professional and five on
 Agency / SIU, sharing your plan's investigation allowance), for your own business's investigations, while your license
 is active. You may release and replace retired workstations within reasonable monthly limits (up to three replacements
-per calendar month) rather than rotating a single seat across active concurrent users. You may not:
+per calendar month) rather than rotating a single seat across active concurrent users. A standalone
+investigation-pack key covers one workstation. You may not:
 - copy, resell, rent, sublicense or share the Software or your license key outside your licensed organization;
 - reverse engineer, decompile or bypass its licensing, seat limits, usage limits or security, except where the law allows it;
 - use the Software to build a competing product or a data resale service.
@@ -63,24 +64,27 @@ Privacy Policy (unless you run a case with Deterministic Mode enabled to skip ex
 enter information you are not permitted to process this way.
 
 ## 6A. Confidentiality and non-competition by us
-Although Ace, Private Investigations LLC also operates a regional private investigation practice, we operate A.C.E. Recon and its licensing and
-vendor relay strictly as an independent software service provider. We will treat all non-public operational metadata
-that passes through our licensing, relay or alert systems (including hashed case identifiers, monitored profile URLs
-and alert recipients) as confidential to you. We will never inspect, retain, use or disclose any information processed
-through your license to conduct competing investigative work, and we will never solicit or contact any client, law firm
-or insurance carrier identified through your use of the Software.
+Ace, Private Investigations LLC also operates a regional private investigation practice. We run A.C.E. Recon separately from that practice,
+as a software service. Information we receive because of your use of the Software, as described in our Privacy Policy
+(for example license and usage records, hashed case references, monitored profile links passing through alerts, and
+alert recipients), is confidential to you. We use it only to provide, bill for, secure and support the Software, and
+we keep it only as long as the Privacy Policy states. We will not use it for our own investigative work, we will not
+disclose it except to the service providers that operate the Software for us or where the law requires, and we will
+not use it to solicit or contact your clients. This does not restrict our dealings with anyone we know or meet
+independently of your use of the Software.
 
 ## 7. Plans, billing and cancellation
 Plans, prices, workstation seat limits and included investigations are shown at checkout. Subscriptions renew
 automatically each billing period until cancelled. You can cancel at any time from Manage billing; cancellation takes
 effect at the end of the current period and you keep access until then. Upgrades take effect immediately; downgrades at
-the next renewal.
+the next renewal. Annual plans are billed once a year and receive the plan's monthly allowance each month.
 An investigation counts against your allowance once, when it completes or is paused at 8% or more; an investigation
-stopped before 8% does not count. While your subscription renews continuously, unused base investigations from the
-ending period carry forward into the next period up to one times (1x) your plan's monthly investigation allowance (so
-your total base balance never exceeds 2x your plan's monthly allowance); unused investigations expire if your
-subscription ends or is cancelled. One-time add-on packs (such as extra investigations or Watchtower targets) remain
-available until their stated 30-day expiration date.
+stopped before 8% does not count. While your subscription continues, unused plan investigations carry forward to the
+next month, up to your plan's monthly allowance (so your plan balance never exceeds twice the monthly allowance).
+Unused plan investigations end when your subscription ends.
+Investigation packs are one-time purchases of 3 investigations each and do not expire. A pack bought without a
+subscription comes with its own license key. A pack added to a subscription key stays on that key, and any unused pack
+investigations remain on it if the subscription ends. Watchtower add-on targets last 30 days from purchase.
 Fees are non-refundable except where the law requires. Taxes may apply.
 
 ## 8. Updates and service changes
