@@ -1,6 +1,6 @@
 # A.C.E. Recon Privacy Policy
 
-Version 2026-11-30.
+Version 2026-12-01.
 
 This policy explains what information Ace, Private Investigations LLC ("we") handles when you use A.C.E. Recon (the "Software").
 
@@ -11,13 +11,13 @@ workstation. We do not receive copies of your case files or reports.
 ## What we receive about you
 - **License and account:** your license key, plan, the hardware identifier of the workstation the key is bound to,
   the name and email given at purchase, and the version of these terms you accepted and when.
-- **Usage:** the number of investigations run and cryptographic hashes of their case reference IDs, app version,
-  estimated processing cost and error reports you choose to send. Raw case folder names are hashed before storage in
-  our licensing database.
+- **Usage:** the number of investigations run, app version, estimated processing cost and error reports you choose
+  to send. Case reference IDs (case folder names, which can include a subject's surname) are sent with these requests
+  and stored only as cryptographic hashes.
 - **Billing:** payments are processed by Stripe. We receive the payment status and the email and name on the
   purchase, not your card details.
 - **Watchtower email alerts:** the address alerts are sent to, the monitored profile link and the alert screenshot,
-  which pass through our email service to deliver the alert.
+  which pass through our email service to deliver the alert. We do not store the link or the screenshot.
 
 ## What is sent to service providers during an investigation
 To search and analyze, the Software sends parts of case data through our relay to these providers:
@@ -27,7 +27,8 @@ To search and analyze, the Software sends parts of case data through our relay t
 
 This can include the subject's name, locations, relatives, public profile links and text, and screenshots of public
 pages. Our relay forwards these requests. For billing and abuse limits it keeps the license key, workstation
-identifier, case reference ID and counts of requests per case; it does not store the content of the requests. Each provider handles the data under
+identifier, a hash of the case reference ID and counts of requests per case; it does not store the content of the
+requests. Each provider handles the data under
 its own terms and data policies for business API use.
 
 Public records searches are sent directly to the government sources (for example the Treasury OFAC list, FEC, NPPES,
@@ -39,7 +40,7 @@ support and improve the Software. We do not sell personal information.
 
 ## Retention
 License and billing records are kept while your license is active and as long as needed for tax, legal and dispute
-purposes. Usage records are kept for 24 months.
+purposes. Usage records (investigation counts, per-case request counts and error reports) are kept for 24 months.
 
 ## Security
 License traffic is encrypted, service provider keys are held on our servers and not on your workstation, and access
