@@ -1,6 +1,6 @@
 # A.C.E. Recon Privacy Policy
 
-Version 2026-12-16.
+Version 2026-12-17.
 
 This policy explains what information Ace, Private Investigations LLC ("we") handles when you use A.C.E. Recon (the "Software").
 
@@ -12,9 +12,14 @@ workstation. We do not receive copies of your case files or reports.
 - **License and account:** your license key, plan, the hardware identifier of each workstation the key is used on,
   the workstation name shown at activation (your computer's name unless you change or clear it), the name and email
   given at purchase, and the version of these terms you accepted and when.
-- **Usage:** the number of investigations run, app version, estimated processing cost and error reports you choose
-  to send. Case reference IDs (case folder names, which can include a subject's surname) are sent with these requests
-  and stored only as cryptographic hashes.
+- **Usage:** the number of investigations run, app version and estimated processing cost. Case reference IDs (case
+  folder names, which can include a subject's surname) are sent with these requests and stored only as cryptographic
+  hashes.
+- **Error reports:** when something fails, the Software automatically sends us a report with your license key and
+  workstation identifier, the app version and operating system, the type of investigation, which step, source or court
+  site failed, the kind of error, where in our code it happened, and counts and timings. These reports do not include
+  subject names, addresses, search text, case files or the original error message. You can turn them off at any time
+  under Support & feedback.
 - **Billing:** payments are processed by Stripe. We receive the payment status and the email and name on the
   purchase, not your card details.
 - **Watchtower email alerts:** the address alerts are sent to, the monitored profile link and the alert screenshot,
