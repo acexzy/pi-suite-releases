@@ -1,6 +1,6 @@
 # A.C.E. Recon Privacy Policy
 
-Version 2026-12-17.
+Version 2026-12-18.
 
 This policy explains what information Ace, Private Investigations LLC ("we") handles when you use A.C.E. Recon (the "Software").
 
