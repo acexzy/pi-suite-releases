@@ -1,6 +1,6 @@
 # A.C.E. Recon Privacy Policy
 
-Version 2026-12-01.
+Version 2026-12-16.
 
 This policy explains what information Ace, Private Investigations LLC ("we") handles when you use A.C.E. Recon (the "Software").
 
@@ -9,8 +9,9 @@ Case files, subject details, reports, screenshots, evidence archives and Watchto
 workstation. We do not receive copies of your case files or reports.
 
 ## What we receive about you
-- **License and account:** your license key, plan, the hardware identifier of the workstation the key is bound to,
-  the name and email given at purchase, and the version of these terms you accepted and when.
+- **License and account:** your license key, plan, the hardware identifier of each workstation the key is used on,
+  the workstation name shown at activation (your computer's name unless you change or clear it), the name and email
+  given at purchase, and the version of these terms you accepted and when.
 - **Usage:** the number of investigations run, app version, estimated processing cost and error reports you choose
   to send. Case reference IDs (case folder names, which can include a subject's surname) are sent with these requests
   and stored only as cryptographic hashes.
@@ -23,6 +24,7 @@ workstation. We do not receive copies of your case files or reports.
 To search and analyze, the Software sends parts of case data through our relay to these providers:
 - web and news search: SerpApi;
 - profile data collection: Apify;
+- state and local court record index searches: judyrecords;
 - text and image analysis: OpenAI and Google.
 
 This can include the subject's name, locations, relatives, public profile links and text, and screenshots of public
