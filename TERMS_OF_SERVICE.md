@@ -1,6 +1,6 @@
 # A.C.E. Recon Terms of Service
 
-Version 2026-12-17.
+Version 2026-12-18.
 
 These terms are an agreement between you and Ace, Private Investigations LLC ("we", "us"). "You" means the person who activates or uses
 A.C.E. Recon (the "Software") and the business they act for. By activating, purchasing or using the Software you agree
@@ -63,6 +63,14 @@ enter. The Software sends parts of case data to outside service providers to sea
 Privacy Policy (unless you run a case with Deterministic Mode enabled to skip external generative AI services). Do not
 enter information you are not permitted to process this way.
 
+**Access after your license ends.** If your license ends for any reason, the Software lets you open and
+decrypt the case files saved on your workstation, download reports already built, export your case files in unencrypted
+form, place legal holds and destroy case files. We charge nothing for this, and it needs no connection to us. Starting
+investigations, searching, editing cases, monitoring and building new reports require an active license. This access
+requires a version of the Software that includes it, installed on a computer that can run it. A case encrypted on
+another computer or user account also needs the recovery passphrase you set. We do not hold copies of your case files,
+your encryption keys or that passphrase, and we cannot recover them for you.
+
 ## 6A. Confidentiality and non-competition by us
 Ace, Private Investigations LLC also operates a regional private investigation practice. We run A.C.E. Recon separately from that practice,
 as a software service. Information we receive because of your use of the Software, as described in our Privacy Policy
@@ -86,6 +94,7 @@ Investigation packs are one-time purchases of 3 investigations each and do not e
 subscription comes with its own license key. A pack added to a subscription key stays on that key, and any unused pack
 investigations remain on it if the subscription ends. Watchtower add-on targets last 30 days from purchase.
 Fees are non-refundable except where the law requires. Taxes may apply.
+Canceling does not remove your saved cases; see "Access after your license ends" in Section 6.
 
 ## 8. Updates and service changes
 The Software updates itself with signed updates. Some features rely on online services operated by us or our
@@ -111,6 +120,7 @@ or your recon accounts.
 ## 12. Ending this agreement
 You may stop using the Software at any time. We may suspend or end your license if you breach these terms or misuse
 the Software. Sections 3, 5, 6, 6A and 9 to 13 continue after the agreement ends.
+Ending your license does not affect your access to saved case files under Section 6.
 
 ## 13. General
 Idaho law governs these terms, without regard to conflict of law rules. Disputes will be resolved in the state or
