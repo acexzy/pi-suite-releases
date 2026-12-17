@@ -1,6 +1,6 @@
 # A.C.E. Recon Terms of Service
 
-Version 2026-12-01.
+Version 2026-12-16.
 
 These terms are an agreement between you and Ace, Private Investigations LLC ("we", "us"). "You" means the person who activates or uses
 A.C.E. Recon (the "Software") and the business they act for. By activating, purchasing or using the Software you agree
